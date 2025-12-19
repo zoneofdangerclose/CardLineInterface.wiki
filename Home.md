@@ -1,6 +1,6 @@
 <html>
 <body>
-<!--StartFragment--><html><head></head><body><h1>Casino Card Games - GitHub Wiki</h1>
+<!--StartFragment--><html><head></head><body><h1>Casino Card Games - GitHub Wiki (made with AI, Thanks Claude.ai!)</h1>
 <h2>Welcome to Casino Card Games</h2>
 <p>A command-line casino simulation featuring Blackjack with persistent chip tracking. Built in Python with plans for future poker implementation.</p>
 <hr>
